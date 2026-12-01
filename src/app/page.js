@@ -3,8 +3,6 @@
 import "./globals.css";
 import "./page.css"
 import "./work-section.css"
-import WorkCard from "./work-card"
-
 import { useEffect, useState } from "react";
 
 export default function HomePage() {
@@ -33,16 +31,23 @@ export default function HomePage() {
                         <div>
                             {/* Left */}
                             <div className="text-left">
-                                <p>Alberte</p>
-                                <p>Øgendahl</p>
-                            </div>
+                                <div className="text-name">
+                                    <p>Alberte</p>
+                                    <p>Øgendahl</p>
+                                </div>
+                                <br/>
+                                <div className="text-date">
+                                    <p className="text-date">{date}</p>
+                                </div>
+                            </div> 
 
                             {/* Right */}
-                            <div className=" font-molen whitespace-nowrap">
-                                <p className="text-7xl font-molen font-semibold leading-none">{date}</p>
+                            <div className="text-right">
                                 <div>
-                                    <p className="text-2xl leading-snug text-center font-fira-code">
-                                        what <br/> im <br/> working <br/> on
+                                    <p className="leading-snug">
+                                        <br/>
+                                        <br/>
+                                        what im <br/> working on
                                     </p>
                                 </div>
                             </div>
@@ -68,21 +73,33 @@ export default function HomePage() {
             <section id="work" className="work-section">
                 <div className="work-container">
                     <div className="work-grid">
-
                         {/* Top row */}
                         <div className="work-top-row">
-                            <div className="work-title">
-                            </div>                            
+                            <div className="large-project-card">
+                                <div className="large-project-image">
+                                <p className="wor   k-title"> My <br/> projects </p>
+                                </div>
+                            </div>
+                            <div className="small-project-card1">
+                            </div>
+                            <div className="small-project-card2">
+                            </div>
+
+                        </div>
+                        {/* Bottom Row */}
+                        <div className="work-bottom-row">
                         </div>
                     </div>
                 </div>
             </section>
 
             {/* Free Time Section */}
-            <section id="play" className="min-h-screen w-full bg-cover bg-no-repeat scroll-mt-24" style={{backgroundColor: "var(--bg2)"}}>
+            <section id="free-time" className="min-h-screen w-full bg-cover bg-no-repeat scroll-mt-24" style={{backgroundColor: "var(--bg2)"}}>
                 <div className="main-text-play">
                 </div>
             </section>
         </main>
     );
 } 
+
+

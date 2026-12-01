@@ -10,7 +10,7 @@
     width: 100%;
 
     background:
-    url("/pfp.png");
+    url("/pfpred.png");
 
     background-size: cover;
     background-position: center;
@@ -21,9 +21,82 @@
     border-radius: 25px
 }
 
-.text-left p{
+.text-left {
     color: var(--header);
     font-size: 2.5rem;
     font-family: var(--font-CinzelDeco);
+}
 
+.text-name {
+    font-family: molen;
+    font-size: 85px;
+    line-height: 1;
+}
+
+.text-date{
+    font-size: 4.68rem;
+    color: var(--header);
+    font-weight: 500;
+    line-height: 1;
+    font-family: molen;
+}
+
+.text-right {
+    white-space: nowwrap;
+    font-family: molen;
+}
+
+.text-right p {
+    text-align: right;
+    padding-left: 15px;
+    font-family: var(--font-fira);
+    font-size: 75px;
+    color: var(--bg2);
+}
+
+    /* Work and projects section */
+/*______________________________________________________________________________*/
+
+.work-top-row {
+    align-content: left;
+}
+
+.large-project-card {
+    min-height: 60vh;
+    min-width: 35%;
+    background: url("/download5.jpg");
+    border-radius: 20px;
+
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.large-project-card p {
+    font-size: 45px;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--header);
+}
+
+.small-project-card1 {
+    min-height: 30vh;
+    min-width: 35%;
+    padding-left: 10px;
+    border-radius: 20px;
+    background: url("/createtestimonialsc.png");
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.small-project-card2 {
+    min-height: 30vh;
+    min-width: 35%;
+    padding-left: 10px;
+    border-radius: 20px;
+    background: url("/readingJournal.png");
+
+    background-size: cover;
+    background-repeat: no-repeat;
 }
